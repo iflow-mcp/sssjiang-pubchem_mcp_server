@@ -1,5 +1,5 @@
 [project]
-name = "pubchem_mcp_server"
+name = "iflow-mcp_sssjiang_pubchem_mcp_server"
 version = "0.1.5"
 description = ""
 authors = [
